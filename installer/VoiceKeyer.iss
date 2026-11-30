@@ -48,6 +48,9 @@ VersionInfoVersion={#MyAppVersion}
 
 DefaultDirName={autopf}\{#MyAppPublisher}\{#MyAppShortName}
 DefaultGroupName={#MyAppPublisher}\{#MyAppName}
+; Without this an upgrade reuses the Start menu folder recorded by the old install ("Voice Keyer")
+; and ignores DefaultGroupName.
+UsePreviousGroup=no
 DisableProgramGroupPage=yes
 DisableDirPage=no
 AllowNoIcons=yes
