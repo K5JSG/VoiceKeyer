@@ -10,7 +10,7 @@
     <Product>Voice Keyer</Product>
     <AssemblyTitle>Voice Keyer</AssemblyTitle>
     <Company>K5JSG</Company>
-    <Version>1.4.1</Version>
+    <Version>1.4.2</Version>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
     <ApplicationIcon>Assets\logo.ico</ApplicationIcon>
   </PropertyGroup>
@@ -36,8 +36,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="NAudio" Version="3.2.0" />
-    <PackageReference Include="System.IO.Ports" Version="10.0.13" />
+    <PackageReference Include="NAudio" Version="3.3.0" />
+    <PackageReference Include="System.IO.Ports" Version="11.0.0" />
   </ItemGroup>
 
 </Project>
