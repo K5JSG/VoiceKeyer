@@ -47,7 +47,7 @@ AppUpdatesURL={#MyAppURL}/releases
 VersionInfoVersion={#MyAppVersion}
 
 DefaultDirName={autopf}\{#MyAppPublisher}\{#MyAppShortName}
-DefaultGroupName={#MyAppName}
+DefaultGroupName={#MyAppPublisher}\{#MyAppName}
 DisableProgramGroupPage=yes
 DisableDirPage=no
 AllowNoIcons=yes
@@ -101,6 +101,11 @@ Source: "..\THIRD-PARTY-NOTICES.md"; DestDir: "{app}"; Flags: ignoreversion
 Name: "{autodesktop}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; Tasks: desktopicon
 Name: "{group}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"
 Name: "{group}\Uninstall {#MyAppName}"; Filename: "{uninstallexe}"
+
+[InstallDelete]
+; Older versions put the shortcuts in a top-level "Voice Keyer" Start menu folder;
+; they now live in K5JSG\Voice Keyer, so remove the old folder on upgrade.
+Type: filesandordirs; Name: "{autoprograms}\{#MyAppName}"
 
 [Run]
 Filename: "{app}\{#MyAppExeName}"; Description: "Launch {#MyAppName} now"; \
