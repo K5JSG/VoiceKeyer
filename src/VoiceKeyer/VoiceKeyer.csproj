@@ -9,8 +9,10 @@
     <AssemblyName>VoiceKeyer</AssemblyName>
     <Product>Voice Keyer</Product>
     <AssemblyTitle>Voice Keyer</AssemblyTitle>
+    <Authors>Jeremy S. Gaynor</Authors>
     <Company>K5JSG</Company>
-    <Version>1.4.3</Version>
+    <Copyright>Copyright © 2026 Jeremy S. Gaynor, K5JSG. All rights reserved.</Copyright>
+    <Version>1.4.4</Version>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
     <ApplicationIcon>Assets\logo.ico</ApplicationIcon>
   </PropertyGroup>

@@ -109,3 +109,5 @@ trainer/                Colab training notebook
 ## License
 
 Voice Keyer is free software, released under the GNU General Public License v3.0 (see `License.txt`). It ships with third-party components under their own licenses: see `THIRD-PARTY-NOTICES.md`.
+
+Copyright © 2026 Jeremy S. Gaynor, K5JSG. All rights reserved.
